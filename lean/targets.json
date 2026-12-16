@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-205853-9420-SetsWithAtMostOneRepeatedSumHaveSharpUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a335de97ff38e99657bad4b8fd7564351f70822c4b3d1e0ca513225d0332a752",
+      "source": {
+        "revision": "72c9e9dc0967809cfd75beabd0b1ade67dc8e0f7",
+        "path": "README.md",
+        "sha256": "d87ce62a2ce21e83f246ef6dc0ac10dd2cdc3fa597ae039b49f1be33c26289de",
+        "authors": [
+          "Paul Erdős",
+          "Róbert Freud"
+        ],
+        "locator": "Erdős, Some of my forgotten problems in number theory, section 2, printed pp. 39–40, final paragraph on p. 39 through the proposed asymptotic equality at the top of p. 40. Explicit upper-bound clause in Erdős Problems, no. 864.",
+        "prior_credit": "Erdős attributes the problem to joint work with Freud and reports their matching asymptotic lower bound. Erdős Problems describes a construction using a Sidon set and its reflection."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that for every $\\varepsilon>0$ there exists $N_0\\in\\mathbb{N}$ such that for every integer $N\\ge N_0$ and every set $A$ satisfying the assumptions, $$|A|\\le (1+\\varepsilon)\\frac{2}{\\sqrt{3}}\\sqrt{N}.$$",
+          "title": "Erdős Problem 864 on an upper bound when at most one sum has multiple representations",
+          "value": "The question determines whether admitting a single repeated sum can increase the leading constant beyond the one attained by the known construction."
+        },
+        "zh": {
+          "statement": "是否对每个 $\\varepsilon>0$ 都存在 $N_0\\in\\mathbb{N}$，使得对每个整数 $N\\ge N_0$ 和每个满足假设的集合 $A$，都有 $$|A|\\le (1+\\varepsilon)\\frac{2}{\\sqrt{3}}\\sqrt{N}.$$",
+          "title": "埃尔德什第 864 题中至多一个和有多种表示时的集合大小上界",
+          "value": "这道题检验允许至多一个和有多种表示时，已知构造达到的规模是否给出了最优首项常数。"
+        }
+      }
+    }
+  }
 }
